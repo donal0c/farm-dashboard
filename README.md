@@ -1,13 +1,16 @@
 # AgriView
 
-AgriView is a saved-farm weekly action brief for Irish farmers. It turns a
-small set of public weather, land, water, scheme, and market sources into three
-traceable priorities, then keeps the underlying evidence available in focused
-drill-downs.
+**Which two days look driest on this farm, and what else needs attention this week?**
 
-The product is intentionally a screening and planning aid. It does not claim
-field ownership, official Eircode precision, scheme eligibility, agronomic
-permission, or legal compliance.
+[Open AgriView](https://farm-dashboard-gamma.vercel.app)
+
+![An example Galway brief showing a Saturday and Sunday window, daily rainfall and two other priorities](e2e/chunk-one.spec.ts-snapshots/this-week-desktop-light-chromium-darwin.png)
+
+In this Galway example, the weekend stands out because the forecast shows just 0.8 mm of rain across both days. Open the evidence beneath the headline to see the rule that picked them.
+
+AgriView turns public Irish weather, land, water, scheme and market data into three priorities for a saved farm. The methodology page shows where coverage is incomplete or a source has gone stale.
+
+The brief helps with planning. Check field conditions and permissions separately. A pin cannot establish ownership, scheme eligibility or legal compliance.
 
 ## Product workflow
 
